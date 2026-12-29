@@ -120,10 +120,10 @@
 .dl-card-qr img{display:block;width:118px;height:118px;border-radius:8px;background:#fff}
 .dl-card-qr span{font-size:11.5px;color:var(--muted)}
 
-/* 頁首品牌不做站內跳轉 */
+/* 页首品牌不做站内跳转 */
 .ch-page .brand{color:inherit;text-decoration:none;cursor:default}
 
-/* ---------- 頁首聯絡入口 ---------- */
+/* ---------- 页首联络入口 ---------- */
 .ch-cta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
 .ch-cta .btn{
   font-size:12.5px;font-weight:700;line-height:1.2;
